@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Web Developer Santai</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Halo, Aku Web Developer Santai 😎</h1>
+    <p>Bikin web sambil denger musik, hasilnya? ya... begitulah.</p>
+  </header>
+
+  <section class="projects">
+    <h2>🔥 Proyekku</h2>
+    <ul>
+      <li>🌐 <strong>Web Portofolio</strong> - tempat ini sendiri 😆</li>
+      <li>🎲 Random Quotes - generator kutipan receh</li>
+      <li>🍔 Burger Clicker - klik burger biar kenyang pikiran</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>✨ Dibuat dengan santai oleh <strong>mainkerumah</strong></p>
+  </footer>
+</body>
+</html>
+body {
+  font-family: 'Comic Sans MS', sans-serif;
+  background: #fdf6f0;
+  color: #333;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background: #ffd166;
+  padding: 20px;
+}
+.projects {
+  margin: 30px;
+}
+footer {
+  background: #06d6a0;
+  padding: 10px;
+  color: white;
+}
+console.log("Selamat datang di dunia ngoding santai 😎");
